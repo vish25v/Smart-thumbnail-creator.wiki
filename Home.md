@@ -5,13 +5,13 @@ Thumbnail creation:
 •	command line: prefer “Anaconda” python command line with "open as Administrator"
 
 Script will convert any image to standard size(300x300)
-I have made 4 types of Scripts(attached files) :
+there are 5 types of Scripts :
 
 1.Script finalCombine.py:
 
 this script can recognize if there are any human faces in the picture or not
 
-> if face is found:
+> if a face is found:
    it crops the image to (300x300) without cutting the face part of the image while maintaining the position of the face in the picture. 
 e.g
                             
@@ -30,22 +30,24 @@ e.g
 
 2.Script general_crop.py:
 
-  this script will convert the picture to (300x300) while keeping the propostion to its best around the center of the picture, but some part of image will get cropped.(no white boundries)
+  this script will convert the picture to (300x300) while keeping the proposition to its best around the center of the picture, but some part of image will get cropped.(no white boundaries)
 Good when we don’t care if some part of pic gets cropped!
 
           
 
 3.Script only_faces.py:
   when we know all pictures contains human faces, it will have more speed than the finalCombine.py
-  the script will resize image to (300x300) without cutting any part of face in the image and keeping the position of the face at the same propotion of the original image. results are same as finalCombine.py
+  the script will resize image to (300x300) without cutting any part of face in the image and keeping the position of the face at the same proportion of the original image. results are same as finalCombine.py
                                        
 
 4.Script only_logos.py
 
   when we know all pictures have logos in it, it will have more speed than the finalCombine.py
-  t resize the image to (300x300) without cropping any part of the image with a white-boundry of 10-pixels around the picture so that no part of logo get cuts while making a round crop for the App.
+  t resize the image to (300x300) without cropping any part of the image with a white-boundary of 10-pixels around the picture so that no part of logo get cuts while making a round crop for the App.
        
+5. svgcrop.py
 
+this script is only for .svg file, works like general_crop.py. It generates 300x300 thumbnail in .png format with transparent background. if the file is not a .svg file it will skip it. 
 
 Instruction to run these scripts from command line:
 
@@ -58,7 +60,7 @@ On Linux or macOS:
 On Windows:
 “python -m pip install -U pip setuptools”
 
-STEP 2: install ANACONDA ENV FOR PYTHON VIRTUAL ENVIORMENT.
+STEP 2: install ANACONDA ENV FOR PYTHON VIRTUAL ENVIRONMENT.
 
  Download Anaconda for python 3.6 for your respective OS from this link:
 https://www.anaconda.com/download/
@@ -66,14 +68,14 @@ Select the default options when prompted during the installation of Anaconda.
 
 
 >> open Anaconda command prompt with “Run as Administrator”
-Check if conda is set up successfully by typing “conda update anaconda” which should update conda to latest version if its installed succesfully, or by checking conda info by typing ”conda info”
+Check if conda is set up successfully by typing “conda update anaconda” which should update conda to latest version if its installed successfully, or by checking conda info by typing ”conda info”
 
  
 
 
 
 
-Conda info in my PC:
+Conda info on my PC:
  
 
 STEP 4:  Download, Install and set up OpenCV2 
